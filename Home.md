@@ -15,6 +15,7 @@ This is a spaceship game that I built for the DSDN 142 "creative coding I" cours
 * A laser hitting a shield has a different model to a laser hitting a ship.
 * Bullets "fire" directly from the gun barrels, getting this to work involved a lot of changing camera angles and drawing on top of the models, to work out the exact co-ordinates of the gun barrel as the bullet's starting point.
 * The game is resizable, if started on a different screen size it will adjust.
+* The game background is a GIF of blinking stars. The stars themselves were built by a program I made, which made small ellipses glow and fade. I then looped the fading, and outputted images of the star's changing, to use in the background of this program.
 
 
 ## Technical Details
